@@ -203,7 +203,7 @@ module "astroneer" {
   name                    = "astroneer"
   target_node             = "shizuru"
   clone_storage           = "local-lvm"
-  ip_address              = "10.1.1.43"
+  ip_address              = "10.1.1.44"
   gateway_address         = "10.1.1.1"
   cpu_cores               = 4
   memory                  = (8 * 1024)
